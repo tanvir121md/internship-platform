@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internship Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- LANDING PAGE -->
+  <section id="landingPage" class="page-shell">
+    <header class="topbar">
+      <div class="topbar-row">
+        <div>
+          <h1>Automated Internship Aggregation and Matching Platform</h1>
+          <div class="subtitle">Landing page prototype for CIHE students, Career Services, and employers.</div>
+        </div>
+        <div class="role-switcher">
+          <button class="btn outline" onclick="showPage('landing')">Home</button>
+          <button class="btn primary" onclick="showLogin()">Login</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="hero-wrap">
+      <div class="hero">
+        <div class="hero-card">
+          <div class="hero-title">A single platform to connect students, employers, and Career Services.</div>
+          <div class="hero-text">
+            This system helps CIHE students discover relevant internships, allows employers to submit new job opportunities, and gives Career Services a governed approval workflow before listings become visible.
+          </div>
+          <div class="hero-actions">
+            <button class="btn primary" onclick="showLogin()">Get Started</button>
+          </div>
+        </div>
+
+<div class="hero-side hero-card">
+  <h3 style="margin-bottom:16px;">Platform Highlights</h3>
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-icon">🎯</div>
+      <div class="stat-number">24+</div>
+      <div class="stat-title">Smart Matches</div>
+      <div class="helper">Relevant internships recommended based on student skills and preferences.</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon">🏢</div>
+      <div class="stat-number">12+</div>
+      <div class="stat-title">Employer Partners</div>
+      <div class="helper">Multiple employers can post opportunities through one platform.</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon">✅</div>
+      <div class="stat-number">18+</div>
+      <div class="stat-title">Approved Listings</div>
+      <div class="helper">Career Services reviews and approves listings before student access.</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon">🔐</div>
+      <div class="stat-number">3</div>
+      <div class="stat-title">Role Portals</div>
+      <div class="helper">Separate access for students, employers, and Career Services.</div>
+    </div>
+  </div>
+</div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-title">Student Portal</div>
+          <div class="helper">Browse internships, save listings, track applications, and receive alerts based on skills and preferences.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-title">Career Services Portal</div>
+          <div class="helper">Approve, reject, and review internship posts before publishing them to students.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-title">Employer Portal</div>
+          <div class="helper">Create new internship posts, upload job documents, and review student applications from a single dashboard.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-note">All copyright reserved by Tanvir.</div>
+  </section>
+
+  <!-- LOGIN PAGE -->
+  <section id="loginPage" class="hidden">
+    <div class="auth-wrap">
+      <div class="login-card">
+        <div class="login-left">
+          <h2 style="font-size:34px; line-height:1.15; margin-bottom:12px;">Login to your internship platform account</h2>
+          <p style="line-height:1.7; color:#dbeafe;">
+            Select a user role and sign in to access the relevant dashboard. This front-end prototype simulates role-based access for demo purposes.
+          </p>
+
+          <div class="login-points">
+            <div class="login-point">Students can view recommended internships, save roles, and manage application progress.</div>
+            <div class="login-point">Career Services can review and approve job posts before publication.</div>
+            <div class="login-point">Employers can upload new internship listings and manage candidate activity.</div>
+          </div>
+        </div>
+
+        <div class="login-right">
+          <h3 style="font-size:28px; margin-bottom:10px;">Welcome back</h3>
+          <p class="helper">Use any email and password for the prototype. Choose the role you want to demonstrate.</p>
+
+          <form id="loginForm" class="login-form">
+            <input id="emailInput" type="email" placeholder="Enter email address" required />
+            <input id="passwordInput" type="password" placeholder="Enter password" required />
+            <select id="roleSelect" required>
+              <option value="">Select user role</option>
+              <option value="student">Student</option>
+              <option value="admin">Career Services</option>
+              <option value="employer">Employer</option>
+            </select>
+            <div class="actions">
+              <button type="submit" class="btn primary">Login</button>
+              <button type="button" class="btn outline" onclick="showPage('landing')">Back to Home</button>
+            </div>
+          </form>
+
+          <div class="demo-users">
+            <strong>Suggested demo roles</strong><br>
+            Student: student@cihe.demo<br>
+            Career Services: admin@cihe.demo<br>
+            Employer: employer@cihe.demo
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DASHBOARD PAGE -->
+  <section id="dashboardPage" class="hidden">
+    <header class="topbar">
+      <div class="topbar-row">
+        <div>
+          <h1>Automated Internship Aggregation and Matching Platform</h1>
+          <div class="subtitle" id="dashboardSubtitle">Portal view</div>
+        </div>
+        <div class="role-switcher">
+          <button class="btn outline" onclick="logoutToHome()">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="brand-card">
+          <strong id="sidebarTitle">Student Dashboard</strong>
+          <small>Iteration 1 front-end prototype</small>
+        </div>
+
+        <div class="nav" id="navContainer"></div>
+
+        <div class="mini-card">
+          <strong>Portal access</strong>
+          <div class="upload-note mini-note">Users can only access their own role-based dashboard after login.</div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <div id="content"></div>
+      </main>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
