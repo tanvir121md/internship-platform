@@ -1,0 +1,540 @@
+{
+  "users": [
+    {
+      "id": 1779022281842,
+      "fullName": "Mav Rick",
+      "email": "mav12@gmail.com",
+      "password": "1212",
+      "role": "employer"
+    },
+    {
+      "id": 1779022401226,
+      "fullName": "Mav Rick",
+      "email": "mav34@gmail.com",
+      "password": "3434",
+      "role": "admin"
+    },
+    {
+      "id": 1779022531958,
+      "fullName": "Mav Rick",
+      "email": "mav56@gmail.com",
+      "password": "5656",
+      "role": "student"
+    },
+    {
+      "id": 1779661800709,
+      "fullName": "Tanvir2",
+      "email": "tanvir22@gmail.com",
+      "password": "1212",
+      "role": "employer"
+    },
+    {
+      "id": 1779661976107,
+      "fullName": "Tanvir3",
+      "email": "tanvir33@gmail.com",
+      "password": "3333",
+      "role": "student"
+    },
+    {
+      "id": 1779662041862,
+      "fullName": "Tanvir",
+      "email": "tanvir34@gmail.com",
+      "password": "1234",
+      "role": "student"
+    }
+  ],
+  "studentProfiles": [
+    {
+      "id": 1779022594053,
+      "studentEmail": "mav56@gmail.com",
+      "course": "Under Grad",
+      "campus": "Canberra",
+      "skills": "Hadoop",
+      "gpa": "6",
+      "availability": "15 hpw",
+      "portfolioLink": "",
+      "resumeLink": "",
+      "profilePicture": "",
+      "updatedDate": "2026-05-17"
+    },
+    {
+      "id": 1779662118996,
+      "studentEmail": "tanvir34@gmail.com",
+      "course": "IT",
+      "campus": "Canberra",
+      "skills": "Java",
+      "gpa": "6",
+      "availability": "",
+      "portfolioLink": "",
+      "resumeLink": "",
+      "profilePicture": "",
+      "updatedDate": "2026-05-24"
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1779022375480,
+      "title": "Data Analyst",
+      "company": "ABC",
+      "location": "Canberra",
+      "skills": "Hadoop",
+      "salary": "Unpaid",
+      "deadline": "2026-05-31",
+      "jobType": "Remote",
+      "description": "Must know data mining.",
+      "employerEmail": "mav12@gmail.com",
+      "status": "Approved",
+      "source": "Employer",
+      "declineCount": 1,
+      "postedDate": "2026-05-17"
+    },
+    {
+      "id": 1779022428284,
+      "title": "Senior NetSuite Solution Architect (w/m/d)",
+      "company": "Verve",
+      "location": "Frankfurt am Main",
+      "skills": "Imported from API",
+      "salary": "Not specified",
+      "deadline": "Open",
+      "jobType": "Remote",
+      "description": "Imported from Arbeitnow Public Job API. Career Services must review before publishing.",
+      "employerEmail": "external-api@system.local",
+      "status": "Pending",
+      "source": "Arbeitnow API",
+      "declineCount": 0,
+      "postedDate": "2026-05-17"
+    },
+    {
+      "id": 1779022437455,
+      "title": "WEG-Buchhalter (m/w/d)",
+      "company": "Jobbusters® GmbH",
+      "location": "Munich",
+      "skills": "Imported from API",
+      "salary": "Not specified",
+      "deadline": "Open",
+      "jobType": "Remote",
+      "description": "Imported from Arbeitnow Public Job API. Career Services must review before publishing.",
+      "employerEmail": "external-api@system.local",
+      "status": "Pending",
+      "source": "Arbeitnow API",
+      "declineCount": 0,
+      "postedDate": "2026-05-17"
+    },
+    {
+      "id": 1779022432207,
+      "title": "Buchhalter (m/w/d)",
+      "company": "Jobbusters® GmbH",
+      "location": "Gröbenzell",
+      "skills": "Imported from API",
+      "salary": "Not specified",
+      "deadline": "Open",
+      "jobType": "Remote",
+      "description": "Imported from Arbeitnow Public Job API. Career Services must review before publishing.",
+      "employerEmail": "external-api@system.local",
+      "status": "Pending",
+      "source": "Arbeitnow API",
+      "declineCount": 0,
+      "postedDate": "2026-05-17"
+    },
+    {
+      "id": 1779022436548,
+      "title": "Finanzbuchhalter (m/w/d)",
+      "company": "Jobbusters® GmbH",
+      "location": "Passau",
+      "skills": "Imported from API",
+      "salary": "Not specified",
+      "deadline": "Open",
+      "jobType": "Remote",
+      "description": "Imported from Arbeitnow Public Job API. Career Services must review before publishing.",
+      "employerEmail": "external-api@system.local",
+      "status": "Pending",
+      "source": "Arbeitnow API",
+      "declineCount": 0,
+      "postedDate": "2026-05-17"
+    },
+    {
+      "id": 1779022436172,
+      "title": "Frontend Developer Intern",
+      "company": "TechNova",
+      "location": "Sydney",
+      "skills": "HTML, CSS, JavaScript, React",
+      "salary": "$700/week",
+      "deadline": "2026-07-15",
+      "jobType": "Hybrid",
+      "description": "Imported from LinkedIn-style Feed for Career Services review.",
+      "employerEmail": "external-feed@system.local",
+      "status": "Approved",
+      "source": "LinkedIn-style Feed",
+      "declineCount": 0,
+      "postedDate": "2026-05-17"
+    },
+    {
+      "id": 1779022434661,
+      "title": "Cyber Security Intern",
+      "company": "SecureNet",
+      "location": "Canberra",
+      "skills": "Networking, Linux, Security",
+      "salary": "$850/week",
+      "deadline": "2026-07-18",
+      "jobType": "Onsite",
+      "description": "Imported from LinkedIn-style Feed for Career Services review.",
+      "employerEmail": "external-feed@system.local",
+      "status": "Pending",
+      "source": "LinkedIn-style Feed",
+      "declineCount": 0,
+      "postedDate": "2026-05-17"
+    },
+    {
+      "id": 1779022430246,
+      "title": "Cloud Computing Intern",
+      "company": "CloudPeak",
+      "location": "Melbourne",
+      "skills": "AWS, Linux, Docker",
+      "salary": "$800/week",
+      "deadline": "2026-07-22",
+      "jobType": "Remote",
+      "description": "Imported from company career page feed for Career Services review.",
+      "employerEmail": "external-feed@system.local",
+      "status": "Pending",
+      "source": "Company Career Feed",
+      "declineCount": 0,
+      "postedDate": "2026-05-17"
+    },
+    {
+      "id": 1779022428339,
+      "title": "IT Support Intern",
+      "company": "HelpDeskPro",
+      "location": "Brisbane",
+      "skills": "Windows, Troubleshooting",
+      "salary": "$650/week",
+      "deadline": "2026-07-20",
+      "jobType": "Onsite",
+      "description": "Imported from company career page feed for Career Services review.",
+      "employerEmail": "external-feed@system.local",
+      "status": "Approved",
+      "source": "Company Career Feed",
+      "declineCount": 0,
+      "postedDate": "2026-05-17"
+    },
+    {
+      "id": 1779662242757,
+      "title": "Finanzberatung für Frauen und Familien, Nebenberuflich, 100% Home Office möglich, 2. Standbein",
+      "company": "Femvestory",
+      "location": "Hamburg",
+      "skills": "Imported from API",
+      "salary": "Not specified",
+      "deadline": "Open",
+      "jobType": "Remote",
+      "description": "Imported from Arbeitnow Public Job API. Career Services must review before publishing.",
+      "employerEmail": "external-api@system.local",
+      "status": "Pending",
+      "source": "Arbeitnow API",
+      "declineCount": 0,
+      "postedDate": "2026-05-24"
+    },
+    {
+      "id": 1779662242266,
+      "title": "Software Engineer, Platform - Berlin, Germany",
+      "company": "Speechify",
+      "location": "Berlin, Berlin, Germany",
+      "skills": "Imported from API",
+      "salary": "Not specified",
+      "deadline": "Open",
+      "jobType": "Remote",
+      "description": "Imported from Arbeitnow Public Job API. Career Services must review before publishing.",
+      "employerEmail": "external-api@system.local",
+      "status": "Pending",
+      "source": "Arbeitnow API",
+      "declineCount": 0,
+      "postedDate": "2026-05-24"
+    },
+    {
+      "id": 1779662238458,
+      "title": "Software Engineer, Data Infrastructure & Acquisition - Stuttgart, Germany",
+      "company": "Speechify",
+      "location": "Stuttgart, Baden-Württemberg, Germany",
+      "skills": "Imported from API",
+      "salary": "Not specified",
+      "deadline": "Open",
+      "jobType": "Remote",
+      "description": "Imported from Arbeitnow Public Job API. Career Services must review before publishing.",
+      "employerEmail": "external-api@system.local",
+      "status": "Pending",
+      "source": "Arbeitnow API",
+      "declineCount": 0,
+      "postedDate": "2026-05-24"
+    },
+    {
+      "id": 1779662237244,
+      "title": "Senior Account Manager",
+      "company": "Wolt - English",
+      "location": "Stuttgart, Baden-Württemberg, Germany",
+      "skills": "Imported from API",
+      "salary": "Not specified",
+      "deadline": "Open",
+      "jobType": "Remote",
+      "description": "Imported from Arbeitnow Public Job API. Career Services must review before publishing.",
+      "employerEmail": "external-api@system.local",
+      "status": "Pending",
+      "source": "Arbeitnow API",
+      "declineCount": 0,
+      "postedDate": "2026-05-24"
+    },
+    {
+      "id": 1779662244072,
+      "title": "Venture Manager | €110k base + Equity | Berlin",
+      "company": "GENZ4GTM",
+      "location": "Berlin",
+      "skills": "Imported from API",
+      "salary": "Not specified",
+      "deadline": "Open",
+      "jobType": "Remote",
+      "description": "Imported from Arbeitnow Public Job API. Career Services must review before publishing.",
+      "employerEmail": "external-api@system.local",
+      "status": "Pending",
+      "source": "Arbeitnow API",
+      "declineCount": 0,
+      "postedDate": "2026-05-24"
+    }
+  ],
+  "applications": [
+    {
+      "id": 1779022602331,
+      "studentName": "Mav Rick",
+      "studentEmail": "mav56@gmail.com",
+      "jobId": 1779022375480,
+      "jobTitle": "Data Analyst",
+      "company": "ABC",
+      "employerEmail": "mav12@gmail.com",
+      "status": "Applied",
+      "appliedDate": "2026-05-17"
+    },
+    {
+      "id": 1779022608265,
+      "studentName": "Mav Rick",
+      "studentEmail": "mav56@gmail.com",
+      "jobId": 1779022436172,
+      "jobTitle": "Frontend Developer Intern",
+      "company": "TechNova",
+      "employerEmail": "external-feed@system.local",
+      "status": "Applied",
+      "appliedDate": "2026-05-17"
+    },
+    {
+      "id": 1779662129821,
+      "studentName": "Tanvir",
+      "studentEmail": "tanvir34@gmail.com",
+      "jobId": 1779022375480,
+      "jobTitle": "Data Analyst",
+      "company": "ABC",
+      "employerEmail": "mav12@gmail.com",
+      "status": "Applied",
+      "appliedDate": "2026-05-24"
+    },
+    {
+      "id": 1779662388727,
+      "studentName": "Mav Rick",
+      "studentEmail": "mav56@gmail.com",
+      "jobId": 1779022428339,
+      "jobTitle": "IT Support Intern",
+      "company": "HelpDeskPro",
+      "employerEmail": "external-feed@system.local",
+      "status": "Applied",
+      "appliedDate": "2026-05-24"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1779022289198,
+      "email": "mav12@gmail.com",
+      "role": "employer",
+      "message": "Welcome Mav Rick. Your account has been created.",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779022380869,
+      "email": "mav12@gmail.com",
+      "role": "employer",
+      "message": "Your job \"Data Analyst\" has been submitted for review.",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779022402005,
+      "email": "mav34@gmail.com",
+      "role": "admin",
+      "message": "Welcome Mav Rick. Your account has been created.",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779022426459,
+      "email": "mav12@gmail.com",
+      "role": "employer",
+      "message": "Your job \"Data Analyst\" was declined. You may submit it again once.",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779022435155,
+      "email": "mav34@gmail.com",
+      "role": "admin",
+      "message": "8 jobs imported from multiple sources.",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779022446704,
+      "email": "external-feed@system.local",
+      "role": "employer",
+      "message": "Your job \"Frontend Developer Intern\" has been approved.",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779022449033,
+      "email": "external-feed@system.local",
+      "role": "employer",
+      "message": "Your job \"IT Support Intern\" has been approved.",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779022488831,
+      "email": "mav34@gmail.com",
+      "role": "admin",
+      "message": "Declined job resubmitted: Data Analyst",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779022508914,
+      "email": "mav12@gmail.com",
+      "role": "employer",
+      "message": "Your job \"Data Analyst\" has been approved.",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779022535908,
+      "email": "mav56@gmail.com",
+      "role": "student",
+      "message": "Welcome Mav Rick. Your account has been created.",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779022595740,
+      "email": "mav56@gmail.com",
+      "role": "student",
+      "message": "Your academic profile has been saved.",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779022602817,
+      "email": "mav56@gmail.com",
+      "role": "student",
+      "message": "You applied for \"Data Analyst\".",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779022611349,
+      "email": "mav12@gmail.com",
+      "role": "employer",
+      "message": "New candidate applied for \"Data Analyst\".",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779022610036,
+      "email": "mav56@gmail.com",
+      "role": "student",
+      "message": "You applied for \"Frontend Developer Intern\".",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779022608905,
+      "email": "external-feed@system.local",
+      "role": "employer",
+      "message": "New candidate applied for \"Frontend Developer Intern\".",
+      "date": "2026-05-17",
+      "read": false
+    },
+    {
+      "id": 1779661809353,
+      "email": "tanvir22@gmail.com",
+      "role": "employer",
+      "message": "Welcome Tanvir2. Your account has been created.",
+      "date": "2026-05-24",
+      "read": false
+    },
+    {
+      "id": 1779661982969,
+      "email": "tanvir33@gmail.com",
+      "role": "student",
+      "message": "Welcome Tanvir3. Your account has been created.",
+      "date": "2026-05-24",
+      "read": false
+    },
+    {
+      "id": 1779662050380,
+      "email": "tanvir34@gmail.com",
+      "role": "student",
+      "message": "Welcome Tanvir. Your account has been created.",
+      "date": "2026-05-24",
+      "read": false
+    },
+    {
+      "id": 1779662119502,
+      "email": "tanvir34@gmail.com",
+      "role": "student",
+      "message": "Your academic profile has been saved.",
+      "date": "2026-05-24",
+      "read": false
+    },
+    {
+      "id": 1779662137822,
+      "email": "tanvir34@gmail.com",
+      "role": "student",
+      "message": "You applied for \"Data Analyst\".",
+      "date": "2026-05-24",
+      "read": false
+    },
+    {
+      "id": 1779662135163,
+      "email": "mav12@gmail.com",
+      "role": "employer",
+      "message": "New candidate applied for \"Data Analyst\".",
+      "date": "2026-05-24",
+      "read": false
+    },
+    {
+      "id": 1779662236178,
+      "email": "mav34@gmail.com",
+      "role": "admin",
+      "message": "5 jobs imported from multiple sources.",
+      "date": "2026-05-24",
+      "read": false
+    },
+    {
+      "id": 1779662394564,
+      "email": "mav56@gmail.com",
+      "role": "student",
+      "message": "You applied for \"IT Support Intern\".",
+      "date": "2026-05-24",
+      "read": false
+    },
+    {
+      "id": 1779662389309,
+      "email": "external-feed@system.local",
+      "role": "employer",
+      "message": "New candidate applied for \"IT Support Intern\".",
+      "date": "2026-05-24",
+      "read": false
+    }
+  ]
+}

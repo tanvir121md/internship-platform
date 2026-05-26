@@ -2,172 +2,429 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Internship Platform</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Internship Aggregation Platform</title>
+  <link rel="stylesheet" href="style.css"/>
 </head>
+
 <body>
-  <!-- LANDING PAGE -->
+
+  <!-- =========================
+       HOME PAGE
+  ========================== -->
   <section id="landingPage" class="page-shell">
+
     <header class="topbar">
       <div class="topbar-row">
-        <div>
-          <h1>Automated Internship Aggregation and Matching Platform</h1>
-          <div class="subtitle">Landing page prototype for CIHE students, Career Services, and employers.</div>
+
+        <div class="header-brand">
+          <img src="./assets/cihe-logo.png" class="logo" alt="CIHE Logo">
+
+          <div>
+            <h1>Internship Aggregation Platform</h1>
+            <div class="subtitle">Team Tanvir | CIHE</div>
+          </div>
         </div>
-        <div class="role-switcher">
-          <button class="btn outline" onclick="showPage('landing')">Home</button>
-          <button class="btn primary" onclick="showLogin()">Login</button>
+
+        <div class="role-switcher home-role-buttons">
+          <button class="btn outline" onclick="selectRoleFromHome('student')">
+            Student
+          </button>
+
+          <button class="btn outline" onclick="selectRoleFromHome('admin')">
+            Career Services
+          </button>
+
+          <button class="btn outline" onclick="selectRoleFromHome('employer')">
+            Employer
+          </button>
+
+          <button class="btn primary" onclick="showRegister()">
+            Get Started
+          </button>
         </div>
+
       </div>
     </header>
 
-    <div class="hero-wrap">
+    <main class="hero-wrap">
+
       <div class="hero">
+
         <div class="hero-card">
-          <div class="hero-title">A single platform to connect students, employers, and Career Services.</div>
-          <div class="hero-text">
-            This system helps CIHE students discover relevant internships, allows employers to submit new job opportunities, and gives Career Services a governed approval workflow before listings become visible.
+          <div class="hero-title">
+            Connect Students With Verified Internship Opportunities
           </div>
+
+          <div class="hero-text">
+            The Internship Aggregation Platform allows students to apply for approved
+            internships, employers to post opportunities, and Career Services to review
+            and manage internship quality.
+          </div>
+
           <div class="hero-actions">
-            <button class="btn primary" onclick="showLogin()">Get Started</button>
+            <button class="btn primary" onclick="showRegister()">
+              Get Started
+            </button>
+
+            <button class="btn outline" onclick="showLogin()">
+              Login
+            </button>
           </div>
         </div>
 
-<div class="hero-side hero-card">
-  <h3 style="margin-bottom:16px;">Platform Highlights</h3>
-  <div class="stats-grid">
-    <div class="stat-card">
-      <div class="stat-icon">🎯</div>
-      <div class="stat-number">24+</div>
-      <div class="stat-title">Smart Matches</div>
-      <div class="helper">Relevant internships recommended based on student skills and preferences.</div>
-    </div>
+        <div class="hero-side hero-card">
 
-    <div class="stat-card">
-      <div class="stat-icon">🏢</div>
-      <div class="stat-number">12+</div>
-      <div class="stat-title">Employer Partners</div>
-      <div class="helper">Multiple employers can post opportunities through one platform.</div>
-    </div>
+          <h3>Platform Highlights</h3>
 
-    <div class="stat-card">
-      <div class="stat-icon">✅</div>
-      <div class="stat-number">18+</div>
-      <div class="stat-title">Approved Listings</div>
-      <div class="helper">Career Services reviews and approves listings before student access.</div>
-    </div>
+          <div class="stats-grid">
 
-    <div class="stat-card">
-      <div class="stat-icon">🔐</div>
-      <div class="stat-number">3</div>
-      <div class="stat-title">Role Portals</div>
-      <div class="helper">Separate access for students, employers, and Career Services.</div>
-    </div>
-  </div>
-</div>
+            <div class="stat-card">
+              <div class="stat-icon">🎓</div>
+              <div class="stat-title">Student Portal</div>
+
+              <div class="helper">
+                Create academic profile, upload CV, and apply for internships.
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon">🏢</div>
+              <div class="stat-title">Employer Portal</div>
+
+              <div class="helper">
+                Post internship opportunities and manage applicants.
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon">✅</div>
+              <div class="stat-title">Career Services</div>
+
+              <div class="helper">
+                Approve or decline internships before publication.
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon">🌐</div>
+              <div class="stat-title">Job Aggregation</div>
+
+              <div class="helper">
+                Imports internships from multiple external sources automatically.
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
 
       <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-title">Student Portal</div>
-          <div class="helper">Browse internships, save listings, track applications, and receive alerts based on skills and preferences.</div>
-        </div>
-        <div class="feature-card">
-          <div class="feature-title">Career Services Portal</div>
-          <div class="helper">Approve, reject, and review internship posts before publishing them to students.</div>
-        </div>
-        <div class="feature-card">
-          <div class="feature-title">Employer Portal</div>
-          <div class="helper">Create new internship posts, upload job documents, and review student applications from a single dashboard.</div>
-        </div>
-      </div>
-    </div>
 
-    <div class="footer-note">All copyright reserved by Tanvir.</div>
+        <div class="feature-card">
+          <div class="feature-title">Student Dashboard</div>
+
+          <div class="helper">
+            Browse approved internships and manage applications securely.
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-title">Employer Dashboard</div>
+
+          <div class="helper">
+            View applicants only for internships posted by your company.
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-title">Career Services Dashboard</div>
+
+          <div class="helper">
+            Review imported internships and maintain internship quality control.
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+
+    <footer class="footer">
+      © 2026 Internship Aggregation Platform | Team Tanvir | CIHE
+    </footer>
+
   </section>
 
-  <!-- LOGIN PAGE -->
-  <section id="loginPage" class="hidden">
-    <div class="auth-wrap">
+  <!-- =========================
+       REGISTER PAGE
+  ========================== -->
+  <section id="registerPage" class="hidden page-shell">
+
+    <header class="topbar">
+
+      <div class="topbar-row">
+
+        <div class="header-brand">
+          <img src="./assets/cihe-logo.png" class="logo" alt="CIHE Logo">
+
+          <div>
+            <h1>Internship Aggregation Platform</h1>
+            <div class="subtitle">Create your account</div>
+          </div>
+        </div>
+
+        <div class="role-switcher">
+          <button class="btn outline" onclick="showPage('landing')">
+            Home
+          </button>
+
+          <button class="btn primary" onclick="showLogin()">
+            Login
+          </button>
+        </div>
+
+      </div>
+
+    </header>
+
+    <main class="auth-wrap">
+
       <div class="login-card">
+
         <div class="login-left">
-          <h2 style="font-size:34px; line-height:1.15; margin-bottom:12px;">Login to your internship platform account</h2>
-          <p style="line-height:1.7; color:#dbeafe;">
-            Select a user role and sign in to access the relevant dashboard. This front-end prototype simulates role-based access for demo purposes.
+
+          <h2>Create Account</h2>
+
+          <p>
+            Register as a Student, Employer, or Career Services staff member.
+            Your dashboard access will depend on your selected role.
           </p>
 
-          <div class="login-points">
-            <div class="login-point">Students can view recommended internships, save roles, and manage application progress.</div>
-            <div class="login-point">Career Services can review and approve job posts before publication.</div>
-            <div class="login-point">Employers can upload new internship listings and manage candidate activity.</div>
-          </div>
         </div>
 
         <div class="login-right">
-          <h3 style="font-size:28px; margin-bottom:10px;">Welcome back</h3>
-          <p class="helper">Use any email and password for the prototype. Choose the role you want to demonstrate.</p>
 
-          <form id="loginForm" class="login-form">
-            <input id="emailInput" type="email" placeholder="Enter email address" required />
-            <input id="passwordInput" type="password" placeholder="Enter password" required />
-            <select id="roleSelect" required>
-              <option value="">Select user role</option>
+          <h3>Register</h3>
+
+          <form id="registerForm" class="login-form">
+
+            <input
+              id="registerName"
+              type="text"
+              placeholder="Full name"
+              required
+            />
+
+            <input
+              id="registerEmail"
+              type="email"
+              placeholder="Email address"
+              required
+            />
+
+            <input
+              id="registerPassword"
+              type="password"
+              placeholder="Password"
+              required
+            />
+
+            <select id="registerRole" required>
+              <option value="">Select role</option>
               <option value="student">Student</option>
               <option value="admin">Career Services</option>
               <option value="employer">Employer</option>
             </select>
+
             <div class="actions">
-              <button type="submit" class="btn primary">Login</button>
-              <button type="button" class="btn outline" onclick="showPage('landing')">Back to Home</button>
+
+              <button type="submit" class="btn primary">
+                Register
+              </button>
+
+              <button
+                type="button"
+                class="btn outline"
+                onclick="showLogin()"
+              >
+                Already have account?
+              </button>
+
             </div>
+
           </form>
 
-          <div class="demo-users">
-            <strong>Suggested demo roles</strong><br>
-            Student: student@cihe.demo<br>
-            Career Services: admin@cihe.demo<br>
-            Employer: employer@cihe.demo
-          </div>
         </div>
+
       </div>
-    </div>
+
+    </main>
+
+    <footer class="footer">
+      © 2026 Internship Aggregation Platform | Team Tanvir | CIHE
+    </footer>
+
   </section>
 
-  <!-- DASHBOARD PAGE -->
-  <section id="dashboardPage" class="hidden">
+  <!-- =========================
+       LOGIN PAGE
+  ========================== -->
+  <section id="loginPage" class="hidden page-shell">
+
     <header class="topbar">
+
       <div class="topbar-row">
-        <div>
-          <h1>Automated Internship Aggregation and Matching Platform</h1>
-          <div class="subtitle" id="dashboardSubtitle">Portal view</div>
+
+        <div class="header-brand">
+          <img src="./assets/cihe-logo.png" class="logo" alt="CIHE Logo">
+
+          <div>
+            <h1>Internship Aggregation Platform</h1>
+            <div class="subtitle">Login to your account</div>
+          </div>
         </div>
+
         <div class="role-switcher">
-          <button class="btn outline" onclick="logoutToHome()">Logout</button>
+
+          <button class="btn outline" onclick="showPage('landing')">
+            Home
+          </button>
+
+          <button class="btn primary" onclick="showRegister()">
+            Register
+          </button>
+
         </div>
+
       </div>
+
+    </header>
+
+    <main class="auth-wrap">
+
+      <div class="login-card">
+
+        <div class="login-left">
+
+          <h2>Welcome Back</h2>
+
+          <p>
+            Login with your registered account credentials.
+            The platform will automatically redirect you to your dashboard.
+          </p>
+
+        </div>
+
+        <div class="login-right">
+
+          <h3>Login</h3>
+
+          <form id="loginForm" class="login-form">
+
+            <input
+              id="loginEmail"
+              type="email"
+              placeholder="Email address"
+              required
+            />
+
+            <input
+              id="loginPassword"
+              type="password"
+              placeholder="Password"
+              required
+            />
+
+            <div class="actions">
+
+              <button type="submit" class="btn primary">
+                Login
+              </button>
+
+              <button
+                type="button"
+                class="btn outline"
+                onclick="showRegister()"
+              >
+                Create Account
+              </button>
+
+            </div>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </main>
+
+    <footer class="footer">
+      © 2026 Internship Aggregation Platform | Team Tanvir | CIHE
+    </footer>
+
+  </section>
+
+  <!-- =========================
+       DASHBOARD PAGE
+  ========================== -->
+  <section id="dashboardPage" class="hidden page-shell">
+
+    <header class="topbar">
+
+      <div class="topbar-row">
+
+        <div class="header-brand">
+          <img src="./assets/cihe-logo.png" class="logo" alt="CIHE Logo">
+
+          <div>
+            <h1>Internship Aggregation Platform</h1>
+            <div class="subtitle" id="dashboardSubtitle">
+              Dashboard
+            </div>
+          </div>
+        </div>
+
+        <div class="role-switcher">
+
+          <button class="btn outline" onclick="logoutToHome()">
+            Logout
+          </button>
+
+        </div>
+
+      </div>
+
     </header>
 
     <div class="layout">
+
       <aside class="sidebar">
+
         <div class="brand-card">
-          <strong id="sidebarTitle">Student Dashboard</strong>
-          <small>Iteration 1 front-end prototype</small>
+          <strong id="sidebarTitle"></strong>
         </div>
 
         <div class="nav" id="navContainer"></div>
 
-        <div class="mini-card">
-          <strong>Portal access</strong>
-          <div class="upload-note mini-note">Users can only access their own role-based dashboard after login.</div>
-        </div>
       </aside>
 
       <main class="main">
+
         <div id="content"></div>
+
       </main>
+
     </div>
+
+    <footer class="footer">
+      © 2026 Internship Aggregation Platform | Team Tanvir | CIHE
+    </footer>
+
   </section>
 
   <script src="script.js"></script>
+
 </body>
 </html>
